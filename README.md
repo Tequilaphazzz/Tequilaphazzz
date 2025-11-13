@@ -17,12 +17,12 @@ I develop and implement AI solutions that reduce costs and significantly acceler
 ### 🌐 **AI/ML**
 ```python
 OpenAI (GPTs, DALL-E, Whisper) | Claude 3 | Gemini | LLaMA | Hugging Face 
-YandexGPT | LangChain | ElevenLabs | Fine-tuning (PyTorch) | Prompt Engineering
+NanoBanana | LangChain | ElevenLabs | Stable Diffusion | Fine-tuning (PyTorch) | Prompt Engineering
 ```
 ### 💻 **Programming and Infrastructure**
 ```python
-Python | Jupyter | Replit | AWS | Azure | MySQL | Google Firestore 
-GitHub | Make | Zapier | Voiceflow | Bootstrap | FastAPI
+Python | Jupyter | Replit | Cursor | AWS | Azure | MySQL | Google Cloud 
+GitHub | N8N | Make | Zapier | Voiceflow | Flask | Bootstrap | FastAPI
 ```
 ---
 ## 📈 **What I bring to a project?**
