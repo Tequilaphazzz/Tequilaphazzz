@@ -11,7 +11,7 @@ I develop and implement AI solutions that reduce costs and significantly acceler
 | ▶ Working with multimodal models (text/audio/video/tables) | ▶ AI solution monetization               |
 | ▶ Model fine-tuning (Fine-tuning, Transfer Learning) | ▶ Documentation preparation: specifications, briefs, legal aspects |
 | ▶ Building knowledge bases: LangChain, vector databases      | ▶ Client communication management        |
-| ▶ Integration via Zapier/Voiceflow/Make              | ▶ Client team workflow organization         |
+| ▶ Integration via Python libs/n8n/Zapier/Voiceflow/Make              | ▶ Client team workflow organization         |
 | ▶ Local and cloud LLM deployment              |                                                |
 ## 🛠️ **Technology Stack**
 ### 🌐 **AI/ML**
