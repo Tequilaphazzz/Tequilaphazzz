@@ -1,4 +1,4 @@
-# 🚀 **Prompt Engineer**
+# 🚀 **AI / Prompt Engineer**
 I develop and implement AI solutions that reduce costs and significantly accelerate business processes!
 
 💡 Specialization: AI integration into business processes.  
